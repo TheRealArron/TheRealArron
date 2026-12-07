@@ -44,6 +44,7 @@ Common stack items across my projects: Next.js, TypeScript, Tailwind CSS, Go (1.
 ### ✉️ Contact
 
 - GitHub: https://github.com/TheRealArron
+- Portfolio: https://therealarron.github.io/
 - Email: arronreginofficial@gmail.com
 - LinkedIn: linkedin.com/in/arron-regin-630883323
 
